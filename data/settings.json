@@ -1,0 +1,15 @@
+{
+  "build": "7d3k-a19500",
+  "stack": [
+    "csharp",
+    "lua",
+    "php"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 333,
+  "rev": "ckv6-1542"
+}
