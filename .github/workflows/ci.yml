@@ -1,0 +1,9 @@
+name: sh-7d3ka19500
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# aw45-4fe3
